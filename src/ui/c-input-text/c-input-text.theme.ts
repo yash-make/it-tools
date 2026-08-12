@@ -1,17 +1,18 @@
 import { defineThemes } from '../theme/theme.models';
 
+// text-input: white surface, 1px #ddd border, tight 4px radius (rounded.xs).
 export const { useTheme } = defineThemes({
   dark: {
-    backgroundColor: '#333333',
-    borderColor: '#333333',
+    backgroundColor: '#232323',
+    borderColor: '#3a3a3a',
 
     focus: {
-      backgroundColor: '#1ea54c1a',
+      backgroundColor: '#0075de14',
     },
   },
   light: {
     backgroundColor: '#ffffff',
-    borderColor: '#e0e0e69e',
+    borderColor: '#dddddd',
 
     focus: {
       backgroundColor: '#ffffff',

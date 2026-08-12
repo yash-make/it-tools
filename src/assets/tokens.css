@@ -1,0 +1,125 @@
+/**
+ * Design tokens — derived from DESIGN-notion.md (source of truth).
+ * Notion design language: warm paper canvas, near-black Inter type,
+ * one structural blue, decorative-only sticker palette.
+ */
+
+:root {
+  /* ── Colors: brand & accent ─────────────────────────────── */
+  --nt-primary: #0075de;
+  --nt-primary-active: #005bab;
+  --nt-secondary: #213183;
+  --nt-on-primary: #ffffff;
+
+  /* ── Colors: surface ────────────────────────────────────── */
+  --nt-canvas: #ffffff;
+  --nt-canvas-soft: #f6f5f4;
+  --nt-surface: #ffffff;
+  --nt-hairline: #e6e6e6;
+  --nt-input-border: #dddddd;
+
+  /* ── Colors: ink / text ─────────────────────────────────── */
+  --nt-ink: #000000;
+  --nt-ink-secondary: #31302e;
+  --nt-ink-muted: #615d59;
+  --nt-ink-faint: #a39e98;
+
+  /* ── Colors: decorative sticker palette (decoration only) ── */
+  --nt-accent-sky: #62aef0;
+  --nt-accent-purple: #d6b6f6;
+  --nt-accent-purple-deep: #391c57;
+  --nt-accent-pink: #ff64c8;
+  --nt-accent-orange: #dd5b00;
+  --nt-accent-orange-deep: #793400;
+  --nt-accent-teal: #2a9d99;
+  --nt-accent-green: #1aae39;
+  --nt-accent-brown: #523410;
+
+  /* ── Typography: font family ────────────────────────────── */
+  --nt-font-family:
+    'Inter', 'NotionInter', -apple-system, system-ui, 'Segoe UI',
+    'Helvetica Neue', Arial, sans-serif;
+
+  /* ── Typography: scale (font-size / line-height / letter-spacing) ── */
+  --nt-display-1: 700 64px/1 var(--nt-font-family);
+  --nt-display-1-tracking: -2.125px;
+  --nt-display-2: 700 54px/1.04 var(--nt-font-family);
+  --nt-display-2-tracking: -1.875px;
+  --nt-heading-1: 700 40px/1.1 var(--nt-font-family);
+  --nt-heading-1-tracking: -1px;
+  --nt-heading-2: 700 26px/1.23 var(--nt-font-family);
+  --nt-heading-2-tracking: -0.625px;
+  --nt-heading-3: 700 22px/1.27 var(--nt-font-family);
+  --nt-heading-3-tracking: -0.25px;
+  --nt-title: 600 20px/1.4 var(--nt-font-family);
+  --nt-title-tracking: -0.125px;
+  --nt-body-md: 400 16px/1.5 var(--nt-font-family);
+  --nt-body-sm: 400 15px/1.33 var(--nt-font-family);
+  --nt-button: 500 16px/1.5 var(--nt-font-family);
+  --nt-caption: 400 14px/1.43 var(--nt-font-family);
+  --nt-eyebrow: 600 12px/1.33 var(--nt-font-family);
+  --nt-eyebrow-tracking: 0.125px;
+
+  /* ── Radius ─────────────────────────────────────────────── */
+  --nt-radius-xs: 4px;
+  --nt-radius-sm: 5px;
+  --nt-radius-md: 8px;
+  --nt-radius-lg: 12px;
+  --nt-radius-xl: 16px;
+  --nt-radius-full: 9999px;
+
+  /* ── Spacing ────────────────────────────────────────────── */
+  --nt-space-xxs: 4px;
+  --nt-space-xs: 8px;
+  --nt-space-sm: 12px;
+  --nt-space-md: 16px;
+  --nt-space-lg: 24px;
+  --nt-space-xl: 28px;
+  --nt-space-xxl: 32px;
+
+  /* ── Elevation: barely-there layered shadows ────────────── */
+  --nt-shadow-1:
+    rgba(0, 0, 0, 0.01) 0 0.175px 1.041px,
+    rgba(0, 0, 0, 0.02) 0 0.8px 2.925px,
+    rgba(0, 0, 0, 0.027) 0 2.025px 7.847px,
+    rgba(0, 0, 0, 0.04) 0 4px 18px;
+  --nt-shadow-2:
+    rgba(0, 0, 0, 0.01) 0 0.175px 1.041px,
+    rgba(0, 0, 0, 0.02) 0 0.8px 2.925px,
+    rgba(0, 0, 0, 0.027) 0 2.025px 7.847px,
+    rgba(0, 0, 0, 0.04) 0 4px 18px,
+    rgba(0, 0, 0, 0.05) 0 23px 52px;
+
+  /* ── Semantic mapping (canvas/text) ─────────────────────── */
+  --nt-app-bg: var(--nt-canvas-soft);
+  --nt-app-surface: var(--nt-surface);
+  --nt-app-text: var(--nt-ink);
+  --nt-app-text-secondary: var(--nt-ink-secondary);
+  --nt-app-text-muted: var(--nt-ink-muted);
+  --nt-app-text-faint: var(--nt-ink-faint);
+  --nt-app-border: var(--nt-hairline);
+  --nt-nav-bg: var(--nt-canvas);
+  --nt-footer-bg: var(--nt-canvas-soft);
+}
+
+/* ── Dark mode: preserve the daylight paper feel is a light-mode brand;
+      dark mode maps surfaces to a warm charcoal scale, keeps one blue. ── */
+.dark {
+  --nt-app-bg: #1c1c1c;
+  --nt-app-surface: #232323;
+  --nt-app-text: #ffffffd1;
+  --nt-app-text-secondary: #ffffffb8;
+  --nt-app-text-muted: #ffffff80;
+  --nt-app-text-faint: #ffffff52;
+  --nt-app-border: #2e2e2e;
+  --nt-nav-bg: #232323;
+  --nt-footer-bg: #1c1c1c;
+  --nt-input-border: #3a3a3a;
+  --nt-canvas-soft: #1c1c1c;
+  --nt-surface: #232323;
+  --nt-hairline: #2e2e2e;
+  --nt-ink: #ffffffd1;
+  --nt-ink-secondary: #ffffffb8;
+  --nt-ink-muted: #ffffff80;
+  --nt-ink-faint: #ffffff52;
+}

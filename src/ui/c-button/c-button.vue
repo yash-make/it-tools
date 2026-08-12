@@ -74,11 +74,12 @@ const size = computed(() => theme.value.size[sizeName.value]);
   cursor: pointer;
   text-decoration: none;
   height: v-bind('size.width');
-  font-weight: 400;
+  font-weight: 500;
   color: v-bind('variantTheme.textColor');
   padding: 0 14px;
-  border-radius: 4px;
-  transition: background-color cubic-bezier(0.4, 0, 0.2, 1) 0.3s;
+  // button-utility chrome: tighter 8px radius (rounded.md) per DESIGN-notion.md
+  border-radius: 8px;
+  transition: background-color cubic-bezier(0.4, 0, 0.2, 1) 0.3s, transform 0.1s ease;
 
   background-color: v-bind('variantTheme.backgroundColor');
   display: inline-flex;
@@ -89,7 +90,8 @@ const size = computed(() => theme.value.size[sizeName.value]);
 
   // outline-offset: 1px;
   &.round {
-    border-radius: 100px;
+    // pill marketing CTA (rounded.full)
+    border-radius: 9999px;
   }
 
   &.circle {
@@ -105,6 +107,8 @@ const size = computed(() => theme.value.size[sizeName.value]);
 
     &:active {
       background-color: v-bind('variantTheme.pressed.backgroundColor');
+      // brief press transform per DESIGN-notion.md button spec
+      transform: scale(0.98);
     }
   }
 

@@ -256,9 +256,10 @@ defineExpose({
     background-color: v-bind('theme.backgroundColor');
     color: transparent;
     border: 1px solid v-bind('theme.borderColor');
-    border-radius: 4px;
+    // text-input: tight 4px radius (rounded.xs) per DESIGN-notion.md
+    border-radius: var(--nt-radius-xs, 4px);
     padding: 0 4px 0 12px;
-    transition: border-color 0.2s ease-in-out;
+    transition: border-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
 
     .multiline& {
       resize: vertical;
@@ -309,6 +310,8 @@ defineExpose({
       border-color: v-bind('appTheme.primary.color');
 
       background-color: v-bind('theme.focus.backgroundColor');
+      // soft Level-1 elevation on focus per DESIGN-notion.md text-input spec
+      box-shadow: var(--nt-shadow-1);
     }
   }
 

@@ -22,8 +22,11 @@ const { icon, title } = toRefs(props);
 
 <style lang="less" scoped>
 .colored-card {
-  background: rgb(37, 99, 108);
-  background: linear-gradient(48deg, rgba(37, 99, 108, 1) 0%, rgba(59, 149, 111, 1) 60%, rgba(20, 160, 88, 1) 100%);
+  // Polarity-flipped banner card: deep indigo night band per DESIGN-notion.md.
+  // (Note: DESIGN-notion.md covers no announcement-banner component; the deep
+  // indigo hero-band fill is the closest spec'd inverted surface, so it is
+  // reused here instead of the previous off-palette green gradient.)
+  background: var(--nt-secondary, #213183);
   color: #fff;
   border: none;
 
@@ -49,7 +52,7 @@ const { icon, title } = toRefs(props);
       transition: color ease 0.2s;
 
       &:hover {
-        color: rgb(20, 20, 20);
+        color: var(--nt-accent-sky, #62aef0);
       }
     }
   }
