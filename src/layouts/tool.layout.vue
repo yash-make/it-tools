@@ -82,26 +82,32 @@ const toolDescription = computed<string>(() => t(`tools.${i18nKey.value}.descrip
     width: 100%;
 
     .n-h1 {
-      opacity: 0.9;
+      // heading-1: 40px / 700 / tight negative tracking per DESIGN-notion.md
+      opacity: 1;
+      color: var(--nt-app-text, #000000);
       font-size: 40px;
-      font-weight: 400;
+      font-weight: 700;
+      letter-spacing: -1px;
       margin: 0;
-      line-height: 1;
+      line-height: 1.1;
     }
 
     .separator {
-      width: 200px;
-      height: 2px;
-      background: rgb(161, 161, 161);
-      opacity: 0.2;
+      width: 48px;
+      height: 3px;
+      background: var(--nt-primary, #0075de);
+      border-radius: 4px;
 
-      margin: 10px 0;
+      margin: 14px 0;
     }
 
     .description {
+      // body-md in muted ink per DESIGN-notion.md
       margin: 0;
-
-      opacity: 0.7;
+      font-size: 16px;
+      line-height: 1.5;
+      color: var(--nt-app-text-muted, #615d59);
+      opacity: 1;
     }
   }
 }

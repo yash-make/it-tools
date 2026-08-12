@@ -90,7 +90,7 @@ const tools = computed<ToolCategory[]>(() => [
     </template>
 
     <template #content>
-      <div flex items-center justify-center gap-2>
+      <div class="nav-bar" flex items-center justify-center gap-2>
         <c-button
           circle
           variant="text"
@@ -152,24 +152,39 @@ const tools = computed<ToolCategory[]>(() => [
 //     background-size: @size @size;
 // }
 
+.nav-bar {
+  // nav-bar: slim sticky bar, canvas surface, hairline bottom border per DESIGN-notion.md
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--nt-nav-bg, #ffffff);
+  border-bottom: 1px solid var(--nt-app-border, #e6e6e6);
+  padding: 12px 16px;
+  margin: -26px -26px 26px;
+}
+
 .support-button {
-  background: rgb(37, 99, 108);
-  background: linear-gradient(48deg, rgba(37, 99, 108, 1) 0%, rgba(59, 149, 111, 1) 60%, rgba(20, 160, 88, 1) 100%);
+  // single structural blue CTA (button-primary pill) per DESIGN-notion.md
+  background: var(--nt-primary, #0075de);
   color: #fff !important;
-  transition: padding ease 0.2s !important;
+  border-radius: 9999px;
+  transition: padding ease 0.2s, background-color 0.2s ease !important;
 
   &:hover {
     color: #fff;
+    background: var(--nt-primary-active, #005bab);
     padding-left: 30px;
     padding-right: 30px;
   }
 }
 
 .footer {
+  // footer: warm canvas-soft band, secondary ink text, caption type
   text-align: center;
-  color: #838587;
+  color: var(--nt-app-text-muted, #615d59);
+  font-size: 14px;
   margin-top: 20px;
-  padding: 20px 0;
+  padding: 32px 0 20px;
 }
 
 .sider-content {
@@ -178,6 +193,7 @@ const tools = computed<ToolCategory[]>(() => [
 }
 
 .hero-wrapper {
+  // hero-band: deep indigo night island per DESIGN-notion.md
   position: absolute;
   display: block;
   left: 0;
@@ -199,7 +215,8 @@ const tools = computed<ToolCategory[]>(() => [
 
     .title {
       font-size: 25px;
-      font-weight: 600;
+      font-weight: 700;
+      letter-spacing: -0.5px;
     }
 
     .divider {
@@ -211,7 +228,8 @@ const tools = computed<ToolCategory[]>(() => [
     }
 
     .subtitle {
-      font-size: 16px;
+      font-size: 15px;
+      opacity: 0.82;
     }
   }
 }

@@ -1,34 +1,36 @@
 import { defineThemes } from './theme.models';
 
+// Notion design language (DESIGN-notion.md): warm paper canvas, near-black ink,
+// a single structural blue for actions, and a barely-there elevation system.
 export const { themes: appThemes, useTheme: useAppTheme } = defineThemes({
   light: {
-    background: '#ffffff',
+    background: '#f6f5f4',
     text: {
-      baseColor: '#333639',
-      mutedColor: '#767c82',
+      baseColor: '#31302e',
+      mutedColor: '#615d59',
     },
     default: {
-      color: 'rgba(46, 51, 56, 0.05)',
-      colorHover: 'rgba(46, 51, 56, 0.09)',
-      colorPressed: 'rgba(46, 51, 56, 0.22)',
+      color: 'rgba(0, 0, 0, 0.05)',
+      colorHover: 'rgba(0, 0, 0, 0.09)',
+      colorPressed: 'rgba(0, 0, 0, 0.16)',
     },
     primary: {
-      color: '#18a058',
-      colorHover: '#1ea54c',
-      colorPressed: '#0C7A43',
-      colorFaded: '#18a0582f',
+      color: '#0075de',
+      colorHover: '#1a84e4',
+      colorPressed: '#005bab',
+      colorFaded: '#0075de1f',
     },
     warning: {
-      color: '#f59e0b',
-      colorHover: '#f59e0b',
-      colorPressed: '#f59e0b',
-      colorFaded: '#f59e0b2f',
+      color: '#dd5b00',
+      colorHover: '#e56f1c',
+      colorPressed: '#793400',
+      colorFaded: '#dd5b0024',
     },
     success: {
-      color: '#18a058',
-      colorHover: '#36ad6a',
-      colorPressed: '#0c7a43',
-      colorFaded: '#18a0582f',
+      color: '#1aae39',
+      colorHover: '#2fc04e',
+      colorPressed: '#12852c',
+      colorFaded: '#1aae3924',
     },
     error: {
       color: '#d03050',
@@ -38,7 +40,7 @@ export const { themes: appThemes, useTheme: useAppTheme } = defineThemes({
     },
   },
   dark: {
-    background: '#1e1e1e',
+    background: '#1c1c1c',
     text: {
       baseColor: '#ffffffd1',
       mutedColor: '#ffffff80',
@@ -49,22 +51,22 @@ export const { themes: appThemes, useTheme: useAppTheme } = defineThemes({
       colorPressed: 'rgba(255, 255, 255, 0.24)',
     },
     primary: {
-      color: '#1ea54c',
-      colorHover: '#36AD6A',
-      colorPressed: '#0C7A43',
-      colorFaded: '#18a0582f',
+      color: '#3d92e4',
+      colorHover: '#62aef0',
+      colorPressed: '#0075de',
+      colorFaded: '#0075de2e',
     },
     warning: {
-      color: '#f59e0b',
-      colorHover: '#f59e0b',
-      colorPressed: '#f59e0b',
-      colorFaded: '#f59e0b2f',
+      color: '#e8854a',
+      colorHover: '#f09a64',
+      colorPressed: '#dd5b00',
+      colorFaded: '#dd5b002e',
     },
     success: {
-      color: '#18a058',
-      colorHover: '#36ad6a',
-      colorPressed: '#0c7a43',
-      colorFaded: '#18a0582f',
+      color: '#3ec55b',
+      colorHover: '#55d071',
+      colorPressed: '#1aae39',
+      colorFaded: '#1aae392e',
     },
     error: {
       color: '#e88080',

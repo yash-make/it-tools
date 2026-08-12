@@ -1,11 +1,50 @@
 import type { GlobalThemeOverrides } from 'naive-ui';
 
+// Notion design language — light mode rides the warm paper canvas (#f6f5f4),
+// one structural blue (#0075de) for primary actions and focus/active signals.
+const primary = '#0075de';
+const primaryHover = '#1a84e4';
+const primaryPressed = '#005bab';
+
+const commonLight = {
+  primaryColor: `${primary}FF`,
+  primaryColorHover: `${primaryHover}FF`,
+  primaryColorPressed: `${primaryPressed}FF`,
+  primaryColorSuppl: `${primaryHover}FF`,
+  borderRadius: '8px',
+  fontFamily:
+    '\'Inter\', \'NotionInter\', -apple-system, system-ui, \'Segoe UI\', \'Helvetica Neue\', Arial, sans-serif',
+};
+
 export const lightThemeOverrides: GlobalThemeOverrides = {
+  common: commonLight,
+
   Menu: {
     itemHeight: '32px',
+    itemColorHover: 'rgba(0, 0, 0, 0.04)',
+    itemTextColor: '#31302e',
+    itemTextColorActive: primary,
+    itemIconColorActive: primary,
+    arrowColor: '#615d59',
   },
 
-  Layout: { color: '#f1f5f9' },
+  Layout: {
+    color: '#f6f5f4',
+    siderColor: '#ffffff',
+    siderBorderColor: '#e6e6e6',
+  },
+
+  Card: {
+    color: '#ffffff',
+    borderColor: '#e6e6e6',
+  },
+
+  Table: {
+    tdColor: '#ffffff',
+    thColor: '#f6f5f4',
+    thTextColor: '#615d59',
+    borderColor: '#e6e6e6',
+  },
 
   AutoComplete: {
     peers: {
@@ -16,10 +55,7 @@ export const lightThemeOverrides: GlobalThemeOverrides = {
 
 export const darkThemeOverrides: GlobalThemeOverrides = {
   common: {
-    primaryColor: '#1ea54cFF',
-    primaryColorHover: '#36AD6AFF',
-    primaryColorPressed: '#0C7A43FF',
-    primaryColorSuppl: '#36AD6AFF',
+    ...commonLight,
   },
 
   Notification: {
@@ -34,6 +70,8 @@ export const darkThemeOverrides: GlobalThemeOverrides = {
 
   Menu: {
     itemHeight: '32px',
+    itemTextColorActive: primary,
+    itemIconColorActive: primary,
   },
 
   Layout: {
